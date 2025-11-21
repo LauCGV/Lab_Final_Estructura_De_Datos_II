@@ -47,12 +47,10 @@ public class SalaEspera extends javax.swing.JFrame {
 
         jPanel1 = new javax.swing.JPanel();
         labelMessage1 = new javax.swing.JLabel();
-        btnIniciarPartida = new javax.swing.JButton();
         labelMessage2 = new javax.swing.JLabel();
         jLabel1 = new javax.swing.JLabel();
 
         setDefaultCloseOperation(javax.swing.WindowConstants.EXIT_ON_CLOSE);
-        setMaximumSize(new java.awt.Dimension(1280, 720));
         setMinimumSize(new java.awt.Dimension(1280, 720));
         setResizable(false);
 
@@ -67,14 +65,6 @@ public class SalaEspera extends javax.swing.JFrame {
         labelMessage1.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
         jPanel1.add(labelMessage1, new org.netbeans.lib.awtextra.AbsoluteConstraints(110, 120, 1010, 100));
 
-        btnIniciarPartida.setText("jButton1");
-        btnIniciarPartida.addActionListener(new java.awt.event.ActionListener() {
-            public void actionPerformed(java.awt.event.ActionEvent evt) {
-                btnIniciarPartidaActionPerformed(evt);
-            }
-        });
-        jPanel1.add(btnIniciarPartida, new org.netbeans.lib.awtextra.AbsoluteConstraints(580, 500, -1, -1));
-
         labelMessage2.setFont(new java.awt.Font("Berlin Sans FB Demi", 1, 18)); // NOI18N
         jPanel1.add(labelMessage2, new org.netbeans.lib.awtextra.AbsoluteConstraints(290, 290, 630, 120));
 
@@ -85,18 +75,6 @@ public class SalaEspera extends javax.swing.JFrame {
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
-
-    private void btnIniciarPartidaActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnIniciarPartidaActionPerformed
-
-        this.setVisible(true);
-        
-        while (true) {
-            if (sa.getClient() != null) {
-                sa.start();
-                break;
-            }
-        }
-    }//GEN-LAST:event_btnIniciarPartidaActionPerformed
 
     /**
      * @param args the command line arguments
@@ -136,7 +114,6 @@ public class SalaEspera extends javax.swing.JFrame {
     }
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
-    private javax.swing.JButton btnIniciarPartida;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JLabel labelMessage1;
